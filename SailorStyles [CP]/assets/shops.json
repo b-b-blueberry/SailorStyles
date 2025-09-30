@@ -17,7 +17,10 @@
                         "Action": "OpenShop blueberry.SailorStyles.Shop none 0 2020 33 96 1 1"
                     }
                 }
-            ]
+            ],
+            // Without applying this patch later, other maps may erase the single shop tile set by this mod,
+            // rendering the shop completely unusable and the items unobtainable.
+            "Priority": "Late + 111"
         },
         {
             "LogName": "Sailor Styles: Shops - Data",
