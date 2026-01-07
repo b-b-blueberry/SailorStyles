@@ -108,7 +108,7 @@
                         },
                         {
                             "Id": "blueberry.SailorStyles.SakuraKimono.2.Top",
-                            "ItemId": "(S)blueberry.SailorStyles.SakuraKimono.{{Random:Pink, Purple, Red, White, Yellow |key=kimono}}.T",
+                            "ItemId": "(S)blueberry.SailorStyles.SakuraKimono.{{Random:Pink, Purple, Red, White, Yellow, Black |key=kimono}}.T",
                             "AvailableStock": 1,
                             "AvailableStockLimit": "Player",
                             "AvoidRepeat": true,
@@ -116,7 +116,7 @@
                         },
                         {
                             "Id": "blueberry.SailorStyles.SakuraKimono.2.Bottom",
-                            "ItemId": "(P)blueberry.SailorStyles.SakuraKimono.{{Random:Pink, Purple, Red, White, Yellow |key=kimono}}.B",
+                            "ItemId": "(P)blueberry.SailorStyles.SakuraKimono.{{Random:Pink, Purple, Red, White, Yellow, Black |key=kimono}}.B",
                             "AvailableStock": 1,
                             "AvailableStockLimit": "Player",
                             "AvoidRepeat": true,
@@ -125,7 +125,7 @@
                         // Yukata Collection
                         {
                             "Id": "blueberry.SailorStyles.Yukata.1.Top",
-                            "ItemId": "(S)blueberry.SailorStyles.Yukata.{{Random:Dye, Indigo, Beige, Black, Red |key=yukata}}.T",
+                            "ItemId": "(S)blueberry.SailorStyles.Yukata.{{Random:Dye, Indigo, Beige, Black, Red, Blue |key=yukata}}.T",
                             "AvailableStock": 1,
                             "AvailableStockLimit": "Player",
                             "AvoidRepeat": true,
@@ -133,7 +133,7 @@
                         },
                         {
                             "Id": "blueberry.SailorStyles.Yukata.1.Bottom",
-                            "ItemId": "(P)blueberry.SailorStyles.Yukata.{{Random:Dye, Indigo, Beige, Black, Red |key=yukata}}.B",
+                            "ItemId": "(P)blueberry.SailorStyles.Yukata.{{Random:Dye, Indigo, Beige, Black, Red, Blue |key=yukata}}.B",
                             "AvailableStock": 1,
                             "AvailableStockLimit": "Player",
                             "AvoidRepeat": true,
@@ -141,7 +141,7 @@
                         },
                         {
                             "Id": "blueberry.SailorStyles.Yukata.2.Top",
-                            "ItemId": "(S)blueberry.SailorStyles.Yukata.{{Random:Blue, Grey, White, Green, Brown |key=yukata}}.T",
+                            "ItemId": "(S)blueberry.SailorStyles.Yukata.{{Random:Grey, White, Green, Brown, Purple |key=yukata}}.T",
                             "AvailableStock": 1,
                             "AvailableStockLimit": "Player",
                             "AvoidRepeat": true,
@@ -149,7 +149,7 @@
                         },
                         {
                             "Id": "blueberry.SailorStyles.Yukata.2.Bottom",
-                            "ItemId": "(P)blueberry.SailorStyles.Yukata.{{Random:Blue, Grey, White, Green, Brown |key=yukata}}.B",
+                            "ItemId": "(P)blueberry.SailorStyles.Yukata.{{Random:Grey, White, Green, Brown, Purple |key=yukata}}.B",
                             "AvailableStock": 1,
                             "AvailableStockLimit": "Player",
                             "AvoidRepeat": true,

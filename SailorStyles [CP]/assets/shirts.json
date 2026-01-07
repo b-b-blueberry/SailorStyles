@@ -1027,7 +1027,7 @@
                     "DisplayName": "{{i18n:item.sakurakimono.dye.t.name}}",
                     "Description": "{{i18n:item.sakurakimono.dye.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 123,
+                    "SpriteIndex": 128,
                     "Price": 375,
                     "CanBeDyed": true,
                     "DefaultColor": "255 255 255"
@@ -1037,7 +1037,7 @@
                     "DisplayName": "{{i18n:item.sakurakimono.aqua.t.name}}",
                     "Description": "{{i18n:item.sakurakimono.aqua.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 124,
+                    "SpriteIndex": 129,
                     "Price": 375
                 },
                 "blueberry.SailorStyles.SakuraKimono.Blue.T": {
@@ -1045,7 +1045,7 @@
                     "DisplayName": "{{i18n:item.sakurakimono.blue.t.name}}",
                     "Description": "{{i18n:item.sakurakimono.blue.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 125,
+                    "SpriteIndex": 130,
                     "Price": 375
                 },
                 "blueberry.SailorStyles.SakuraKimono.Green.T": {
@@ -1053,7 +1053,7 @@
                     "DisplayName": "{{i18n:item.sakurakimono.green.t.name}}",
                     "Description": "{{i18n:item.sakurakimono.green.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 126,
+                    "SpriteIndex": 131,
                     "Price": 375
                 },
                 "blueberry.SailorStyles.SakuraKimono.Lemon.T": {
@@ -1061,7 +1061,7 @@
                     "DisplayName": "{{i18n:item.sakurakimono.lemon.t.name}}",
                     "Description": "{{i18n:item.sakurakimono.lemon.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 127,
+                    "SpriteIndex": 132,
                     "Price": 375
                 },
                 "blueberry.SailorStyles.SakuraKimono.Orange.T": {
@@ -1069,7 +1069,7 @@
                     "DisplayName": "{{i18n:item.sakurakimono.indigo.t.name}}",
                     "Description": "{{i18n:item.sakurakimono.indigo.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 128,
+                    "SpriteIndex": 133,
                     "Price": 375
                 },
                 "blueberry.SailorStyles.SakuraKimono.Pink.T": {
@@ -1077,7 +1077,7 @@
                     "DisplayName": "{{i18n:item.sakurakimono.pink.t.name}}",
                     "Description": "{{i18n:item.sakurakimono.pink.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 129,
+                    "SpriteIndex": 134,
                     "Price": 375
                 },
                 "blueberry.SailorStyles.SakuraKimono.Purple.T": {
@@ -1085,7 +1085,7 @@
                     "DisplayName": "{{i18n:item.sakurakimono.purple.t.name}}",
                     "Description": "{{i18n:item.sakurakimono.purple.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 130,
+                    "SpriteIndex": 135,
                     "Price": 375
                 },
                 "blueberry.SailorStyles.SakuraKimono.Red.T": {
@@ -1093,7 +1093,7 @@
                     "DisplayName": "{{i18n:item.sakurakimono.red.t.name}}",
                     "Description": "{{i18n:item.sakurakimono.red.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 131,
+                    "SpriteIndex": 136,
                     "Price": 375
                 },
                 "blueberry.SailorStyles.SakuraKimono.White.T": {
@@ -1101,7 +1101,7 @@
                     "DisplayName": "{{i18n:item.sakurakimono.white.t.name}}",
                     "Description": "{{i18n:item.sakurakimono.white.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 132,
+                    "SpriteIndex": 137,
                     "Price": 375
                 },
                 "blueberry.SailorStyles.SakuraKimono.Yellow.T": {
@@ -1109,7 +1109,15 @@
                     "DisplayName": "{{i18n:item.sakurakimono.yellow.t.name}}",
                     "Description": "{{i18n:item.sakurakimono.yellow.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 133,
+                    "SpriteIndex": 138,
+                    "Price": 375
+                },
+                "blueberry.SailorStyles.SakuraKimono.Black.T": {
+                    "Name": "blueberry.SailorStyles.SakuraKimono.Black.T",
+                    "DisplayName": "{{i18n:item.sakurakimono.black.t.name}}",
+                    "Description": "{{i18n:item.sakurakimono.black.t.description}}",
+                    "Texture": "blueberry.SailorStyles.Shirts",
+                    "SpriteIndex": 139,
                     "Price": 375
                 },
 
@@ -1119,7 +1127,7 @@
                     "DisplayName": "{{i18n:item.stylishrogue.tuxedoblonde.name}}",
                     "Description": "{{i18n:item.stylishrogue.tuxedoblonde.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 134,
+                    "SpriteIndex": 144,
                     "Price": 150
                 },
                 "blueberry.SailorStyles.StylishRogue.TuxedoClassique": {
@@ -1127,7 +1135,7 @@
                     "DisplayName": "{{i18n:item.stylishrogue.tuxedoclassique.name}}",
                     "Description": "{{i18n:item.stylishrogue.tuxedoclassique.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 135,
+                    "SpriteIndex": 145,
                     "Price": 150
                 },
                 "blueberry.SailorStyles.StylishRogue.TuxedoCocktail": {
@@ -1135,7 +1143,7 @@
                     "DisplayName": "{{i18n:item.stylishrogue.tuxedococktail.name}}",
                     "Description": "{{i18n:item.stylishrogue.tuxedococktail.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 136,
+                    "SpriteIndex": 146,
                     "Price": 150
                 },
                 "blueberry.SailorStyles.StylishRogue.TuxedoDeFiance": {
@@ -1143,7 +1151,7 @@
                     "DisplayName": "{{i18n:item.stylishrogue.tuxedodefiance.name}}",
                     "Description": "{{i18n:item.stylishrogue.tuxedodefiance.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 137,
+                    "SpriteIndex": 147,
                     "Price": 150
                 },
                 "blueberry.SailorStyles.StylishRogue.TuxedoDeFleurs": {
@@ -1151,7 +1159,7 @@
                     "DisplayName": "{{i18n:item.stylishrogue.tuxedodefleurs.name}}",
                     "Description": "{{i18n:item.stylishrogue.tuxedodefleurs.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 138,
+                    "SpriteIndex": 148,
                     "Price": 150
                 },
                 "blueberry.SailorStyles.StylishRogue.TuxedoDeLuxe": {
@@ -1159,7 +1167,7 @@
                     "DisplayName": "{{i18n:item.stylishrogue.tuxedodeluxe.name}}",
                     "Description": "{{i18n:item.stylishrogue.tuxedodeluxe.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 139,
+                    "SpriteIndex": 149,
                     "Price": 150
                 },
                 "blueberry.SailorStyles.StylishRogue.TuxedoDeNuit": {
@@ -1167,7 +1175,7 @@
                     "DisplayName": "{{i18n:item.stylishrogue.tuxedodenuit.name}}",
                     "Description": "{{i18n:item.stylishrogue.tuxedodenuit.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 140,
+                    "SpriteIndex": 150,
                     "Price": 150
                 },
                 "blueberry.SailorStyles.StylishRogue.TuxedoMask": {
@@ -1175,7 +1183,7 @@
                     "DisplayName": "{{i18n:item.stylishrogue.tuxedomask.name}}",
                     "Description": "{{i18n:item.stylishrogue.tuxedomask.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 141,
+                    "SpriteIndex": 151,
                     "Price": 150
                 },
                 "blueberry.SailorStyles.StylishRogue.TuxedoMystique": {
@@ -1183,7 +1191,7 @@
                     "DisplayName": "{{i18n:item.stylishrogue.tuxedomystique.name}}",
                     "Description": "{{i18n:item.stylishrogue.tuxedomystique.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 142,
+                    "SpriteIndex": 152,
                     "Price": 150
                 },
                 "blueberry.SailorStyles.StylishRogue.TuxedoRoyale": {
@@ -1191,7 +1199,7 @@
                     "DisplayName": "{{i18n:item.stylishrogue.tuxedoroyale.name}}",
                     "Description": "{{i18n:item.stylishrogue.tuxedoroyale.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 143,
+                    "SpriteIndex": 153,
                     "Price": 150
                 },
 
@@ -1201,7 +1209,7 @@
                     "DisplayName": "{{i18n:item.uniformoperation.chibiblue.name}}",
                     "Description": "{{i18n:item.uniformoperation.chibiblue.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 144,
+                    "SpriteIndex": 160,
                     "Price": 50
                 },
                 "blueberry.SailorStyles.UniformOperation.ChibiWhite": {
@@ -1209,7 +1217,7 @@
                     "DisplayName": "{{i18n:item.uniformoperation.chibiwhite.name}}",
                     "Description": "{{i18n:item.uniformoperation.chibiwhite.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 145,
+                    "SpriteIndex": 161,
                     "Price": 50
                 },
                 "blueberry.SailorStyles.UniformOperation.Jupiter": {
@@ -1217,7 +1225,7 @@
                     "DisplayName": "{{i18n:item.uniformoperation.jupiter.name}}",
                     "Description": "{{i18n:item.uniformoperation.jupiter.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 146,
+                    "SpriteIndex": 162,
                     "Price": 50
                 },
                 "blueberry.SailorStyles.UniformOperation.Mars": {
@@ -1225,7 +1233,7 @@
                     "DisplayName": "{{i18n:item.uniformoperation.mars.name}}",
                     "Description": "{{i18n:item.uniformoperation.mars.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 147,
+                    "SpriteIndex": 163,
                     "Price": 50
                 },
                 "blueberry.SailorStyles.UniformOperation.Mercury": {
@@ -1233,7 +1241,7 @@
                     "DisplayName": "{{i18n:item.uniformoperation.mercury.name}}",
                     "Description": "{{i18n:item.uniformoperation.mercury.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 148,
+                    "SpriteIndex": 164,
                     "Price": 50
                 },
                 "blueberry.SailorStyles.UniformOperation.Moon": {
@@ -1241,7 +1249,7 @@
                     "DisplayName": "{{i18n:item.uniformoperation.moon.name}}",
                     "Description": "{{i18n:item.uniformoperation.moon.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 149,
+                    "SpriteIndex": 165,
                     "Price": 50
                 },
                 "blueberry.SailorStyles.UniformOperation.Stars": {
@@ -1249,7 +1257,7 @@
                     "DisplayName": "{{i18n:item.uniformoperation.stars.name}}",
                     "Description": "{{i18n:item.uniformoperation.stars.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 150,
+                    "SpriteIndex": 166,
                     "Price": 50
                 },
                 "blueberry.SailorStyles.UniformOperation.Venus": {
@@ -1257,7 +1265,7 @@
                     "DisplayName": "{{i18n:item.uniformoperation.venus.name}}",
                     "Description": "{{i18n:item.uniformoperation.venus.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 151,
+                    "SpriteIndex": 167,
                     "Price": 50
                 },
 
@@ -1267,7 +1275,7 @@
                     "DisplayName": "{{i18n:item.yukata.dye.t.name}}",
                     "Description": "{{i18n:item.yukata.dye.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 160,
+                    "SpriteIndex": 176,
                     "Price": 250,
                     "CanBeDyed": true,
                     "DefaultColor": "255 255 255"
@@ -1277,7 +1285,7 @@
                     "DisplayName": "{{i18n:item.yukata.indigo.t.name}}",
                     "Description": "{{i18n:item.yukata.indigo.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 161,
+                    "SpriteIndex": 177,
                     "Price": 250
                 },
                 "blueberry.SailorStyles.Yukata.Beige.T": {
@@ -1285,7 +1293,7 @@
                     "DisplayName": "{{i18n:item.yukata.beige.t.name}}",
                     "Description": "{{i18n:item.yukata.beige.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 162,
+                    "SpriteIndex": 178,
                     "Price": 250
                 },
                 "blueberry.SailorStyles.Yukata.Black.T": {
@@ -1293,7 +1301,7 @@
                     "DisplayName": "{{i18n:item.yukata.black.t.name}}",
                     "Description": "{{i18n:item.yukata.black.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 163,
+                    "SpriteIndex": 179,
                     "Price": 250
                 },
                 "blueberry.SailorStyles.Yukata.Red.T": {
@@ -1301,7 +1309,7 @@
                     "DisplayName": "{{i18n:item.yukata.red.t.name}}",
                     "Description": "{{i18n:item.yukata.red.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 164,
+                    "SpriteIndex": 180,
                     "Price": 250
                 },
                 "blueberry.SailorStyles.Yukata.Blue.T": {
@@ -1309,7 +1317,7 @@
                     "DisplayName": "{{i18n:item.yukata.blue.t.name}}",
                     "Description": "{{i18n:item.yukata.blue.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 165,
+                    "SpriteIndex": 181,
                     "Price": 250
                 },
                 "blueberry.SailorStyles.Yukata.Grey.T": {
@@ -1317,7 +1325,7 @@
                     "DisplayName": "{{i18n:item.yukata.grey.t.name}}",
                     "Description": "{{i18n:item.yukata.grey.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 166,
+                    "SpriteIndex": 182,
                     "Price": 250
                 },
                 "blueberry.SailorStyles.Yukata.White.T": {
@@ -1325,7 +1333,7 @@
                     "DisplayName": "{{i18n:item.yukata.white.t.name}}",
                     "Description": "{{i18n:item.yukata.white.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 167,
+                    "SpriteIndex": 183,
                     "Price": 250
                 },
                 "blueberry.SailorStyles.Yukata.Green.T": {
@@ -1333,7 +1341,7 @@
                     "DisplayName": "{{i18n:item.yukata.green.t.name}}",
                     "Description": "{{i18n:item.yukata.green.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 168,
+                    "SpriteIndex": 184,
                     "Price": 250
                 },
                 "blueberry.SailorStyles.Yukata.Brown.T": {
@@ -1341,7 +1349,15 @@
                     "DisplayName": "{{i18n:item.yukata.brown.t.name}}",
                     "Description": "{{i18n:item.yukata.brown.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 169,
+                    "SpriteIndex": 185,
+                    "Price": 250
+                },
+                "blueberry.SailorStyles.Yukata.Purple.T": {
+                    "Name": "blueberry.SailorStyles.Yukata.Purple.T",
+                    "DisplayName": "{{i18n:item.yukata.purple.t.name}}",
+                    "Description": "{{i18n:item.yukata.purple.t.description}}",
+                    "Texture": "blueberry.SailorStyles.Shirts",
+                    "SpriteIndex": 186,
                     "Price": 250
                 },
 
@@ -1351,7 +1367,7 @@
                     "DisplayName": "{{i18n:item.hakama.dye.t.name}}",
                     "Description": "{{i18n:item.hakama.dye.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 176,
+                    "SpriteIndex": 192,
                     "Price": 800,
                     "CanBeDyed": true,
                     "DefaultColor": "255 255 255"
@@ -1361,7 +1377,7 @@
                     "DisplayName": "{{i18n:item.hakama.whitegreen.t.name}}",
                     "Description": "{{i18n:item.hakama.whitegreen.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 177,
+                    "SpriteIndex": 193,
                     "Price": 800
                 },
                 "blueberry.SailorStyles.Hakama.BeigeBrown.T": {
@@ -1369,7 +1385,7 @@
                     "DisplayName": "{{i18n:item.hakama.beigebrown.t.name}}",
                     "Description": "{{i18n:item.hakama.beigebrown.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 178,
+                    "SpriteIndex": 194,
                     "Price": 800
                 },
                 "blueberry.SailorStyles.Hakama.WhiteBlack.T": {
@@ -1377,7 +1393,7 @@
                     "DisplayName": "{{i18n:item.hakama.whiteblack.t.name}}",
                     "Description": "{{i18n:item.hakama.whiteblack.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 179,
+                    "SpriteIndex": 195,
                     "Price": 800
                 },
                 "blueberry.SailorStyles.Hakama.WhiteTeal.T": {
@@ -1385,7 +1401,7 @@
                     "DisplayName": "{{i18n:item.hakama.whiteteal.t.name}}",
                     "Description": "{{i18n:item.hakama.whiteteal.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 180,
+                    "SpriteIndex": 196,
                     "Price": 800
                 },
                 "blueberry.SailorStyles.Hakama.WhiteRed.T": {
@@ -1393,7 +1409,7 @@
                     "DisplayName": "{{i18n:item.hakama.whitered.t.name}}",
                     "Description": "{{i18n:item.hakama.whitered.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 181,
+                    "SpriteIndex": 197,
                     "Price": 800
                 },
                 "blueberry.SailorStyles.Hakama.WhiteMagenta.T": {
@@ -1401,7 +1417,7 @@
                     "DisplayName": "{{i18n:item.hakama.whitemagenta.t.name}}",
                     "Description": "{{i18n:item.hakama.whitemagenta.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 182,
+                    "SpriteIndex": 198,
                     "Price": 800
                 },
                 "blueberry.SailorStyles.Hakama.GreenWhite.T": {
@@ -1409,7 +1425,7 @@
                     "DisplayName": "{{i18n:item.hakama.greenwhite.t.name}}",
                     "Description": "{{i18n:item.hakama.greenwhite.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 183,
+                    "SpriteIndex": 199,
                     "Price": 800
                 },
                 "blueberry.SailorStyles.Hakama.WhitePeach.T": {
@@ -1417,7 +1433,7 @@
                     "DisplayName": "{{i18n:item.hakama.whitepeach.t.name}}",
                     "Description": "{{i18n:item.hakama.whitepeach.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 184,
+                    "SpriteIndex": 200,
                     "Price": 800
                 },
                 "blueberry.SailorStyles.Hakama.SnowBlue.T": {
@@ -1425,7 +1441,7 @@
                     "DisplayName": "{{i18n:item.hakama.snowblue.t.name}}",
                     "Description": "{{i18n:item.hakama.snowblue.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 185,
+                    "SpriteIndex": 201,
                     "Price": 800
                 },
                 "blueberry.SailorStyles.Hakama.WhitePurple.T": {
@@ -1433,7 +1449,7 @@
                     "DisplayName": "{{i18n:item.hakama.whitepurple.t.name}}",
                     "Description": "{{i18n:item.hakama.whitepurple.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 186,
+                    "SpriteIndex": 202,
                     "Price": 800
                 },
                 "blueberry.SailorStyles.Hakama.WhiteYellow.T": {
@@ -1441,7 +1457,7 @@
                     "DisplayName": "{{i18n:item.hakama.whiteyellow.t.name}}",
                     "Description": "{{i18n:item.hakama.whiteyellow.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 187,
+                    "SpriteIndex": 203,
                     "Price": 800
                 },
                 "blueberry.SailorStyles.Hakama.AquaBeige.T": {
@@ -1449,7 +1465,7 @@
                     "DisplayName": "{{i18n:item.hakama.aquabeige.t.name}}",
                     "Description": "{{i18n:item.hakama.aquabeige.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 188,
+                    "SpriteIndex": 204,
                     "Price": 800
                 },
                 "blueberry.SailorStyles.Hakama.BlackGrey.T": {
@@ -1457,7 +1473,7 @@
                     "DisplayName": "{{i18n:item.hakama.blackgrey.t.name}}",
                     "Description": "{{i18n:item.hakama.blackgrey.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 189,
+                    "SpriteIndex": 205,
                     "Price": 800
                 },
                 "blueberry.SailorStyles.Hakama.SkyYellow.T": {
@@ -1465,7 +1481,7 @@
                     "DisplayName": "{{i18n:item.hakama.skyyellow.t.name}}",
                     "Description": "{{i18n:item.hakama.skyyellow.t.description}}",
                     "Texture": "blueberry.SailorStyles.Shirts",
-                    "SpriteIndex": 190,
+                    "SpriteIndex": 206,
                     "Price": 800
                 }
             }

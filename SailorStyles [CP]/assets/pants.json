@@ -211,6 +211,15 @@
                     "DefaultColor": "255 255 255",
                     "SpriteIndex": 10
                 },
+                "blueberry.SailorStyles.SakuraKimono.Black.B": {
+                    "Name": "blueberry.SailorStyles.SakuraKimono.Black.B",
+                    "DisplayName": "{{i18n:item.sakurakimono.black.b.name}}",
+                    "Description": "{{i18n:item.sakurakimono.black.b.description}}",
+                    "Price": 375,
+                    "Texture": "blueberry.SailorStyles.Pants.Kimono",
+                    "DefaultColor": "255 255 255",
+                    "SpriteIndex": 11
+                },
 
                 // Tuxedo Pants
                 "blueberry.SailorStyles.TuxedoPants.TuxedoBlanc": {
@@ -368,6 +377,15 @@
                     "Texture": "blueberry.SailorStyles.Pants.Yukata",
                     "DefaultColor": "255 255 255",
                     "SpriteIndex": 9
+                },
+                "blueberry.SailorStyles.Yukata.Purple.B": {
+                    "Name": "blueberry.SailorStyles.Purple.Brown.B",
+                    "DisplayName": "{{i18n:item.yukata.purple.b.name}}",
+                    "Description": "{{i18n:item.yukata.purple.b.description}}",
+                    "Price": 250,
+                    "Texture": "blueberry.SailorStyles.Pants.Yukata",
+                    "DefaultColor": "255 255 255",
+                    "SpriteIndex": 10
                 },
 
                 // Hakama Collection

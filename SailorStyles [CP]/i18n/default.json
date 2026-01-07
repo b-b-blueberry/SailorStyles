@@ -194,6 +194,7 @@
 	"item.sakurakimono.red.t.name": "Kimono (Cherry)",
 	"item.sakurakimono.white.t.name": "Kimono (Apricot)",
 	"item.sakurakimono.yellow.t.name": "Kimono (Pomelo)",
+	"item.sakurakimono.black.t.name": "Kimono (Nasu)",
 
 	"item.sakurakimono.dye.b.name": "Kimono",
 	"item.sakurakimono.aqua.b.name": "Kimono (Aqua)",
@@ -206,6 +207,7 @@
 	"item.sakurakimono.red.b.name": "Kimono (Cherry)",
 	"item.sakurakimono.white.b.name": "Kimono (Apricot)",
 	"item.sakurakimono.yellow.b.name": "Kimono (Pomelo)",
+	"item.sakurakimono.black.b.name": "Kimono (Nasu)",
 
 	// Skirts n' Stuff
 
@@ -300,6 +302,7 @@
 	"item.yukata.white.t.name": "Yukata (Snow)",
 	"item.yukata.green.t.name": "Yukata (Sea)",
 	"item.yukata.brown.t.name": "Yukata (Clay)",
+	"item.yukata.purple.t.name": "Yukata (Plum)",
 
 	"item.yukata.dye.b.name": "Yukata",
 	"item.yukata.indigo.b.name": "Yukata (Indigo)",
@@ -311,6 +314,7 @@
 	"item.yukata.white.b.name": "Yukata (Snow)",
 	"item.yukata.green.b.name": "Yukata (Sea)",
 	"item.yukata.brown.b.name": "Yukata (Clay)",
+	"item.yukata.purple.b.name": "Yukata (Plum)",
 
 	// Hakama Collection
 
@@ -538,6 +542,7 @@
 	"item.sakurakimono.red.t.description": "A red kimono, upper half.",
 	"item.sakurakimono.white.t.description": "A white kimono, upper half.",
 	"item.sakurakimono.yellow.t.description": "A gold kimono, upper half.",
+	"item.sakurakimono.black.t.description": "A black kimono, upper half.",
 
 	"item.sakurakimono.dye.b.description": "A plain kimono, lower half.",
 	"item.sakurakimono.aqua.b.description": "A turquoise kimono, lower half.",
@@ -550,6 +555,7 @@
 	"item.sakurakimono.red.b.description": "A red kimono, lower half.",
 	"item.sakurakimono.white.b.description": "A white kimono, lower half.",
 	"item.sakurakimono.yellow.b.description": "A gold kimono, lower half.",
+	"item.sakurakimono.black.b.description": "A black kimono, lower half.",
 
 	// Skirts n' Stuff
 
@@ -647,6 +653,7 @@
 	"item.yukata.white.t.description": "A white robe, upper half.",
 	"item.yukata.green.t.description": "A green robe, upper half.",
 	"item.yukata.brown.t.description": "A brown robe, upper half.",
+	"item.yukata.purple.t.description": "A purple robe, upper half.",
 
 	"item.yukata.dye.b.description": "A simple robe, lower half.",
 	"item.yukata.indigo.b.description": "An indigo robe, lower half.",
@@ -658,6 +665,7 @@
 	"item.yukata.white.b.description": "A white robe, lower half.",
 	"item.yukata.green.b.description": "A green robe, lower half.",
 	"item.yukata.brown.b.description": "A brown robe, lower half.",
+	"item.yukata.purple.b.description": "A purple robe, lower half.",
 
 	// Hakama Collection
 
