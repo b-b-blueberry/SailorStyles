@@ -386,7 +386,7 @@
 
 	// Dyeable items should NOT mention dyeability. The game adds it automatically.
 
-	// Items with a paired Skirts n' Stuff lower half should include a newline and specifically mention that it needs the bottom
+	// Items with a paired Skirts n' Stuff lower half should include a newline (\n) and specifically mention that it needs the bottom
 	// (e.g. blackdresstop, pinkdressandjacket, whitedress)
 
 	"item.everydayheroes.beigebuttonup.description": "A green sweater snugly wrapped in a buttonup cardigan.",
@@ -492,6 +492,7 @@
 	// Descriptions can just be descriptive of the appearance, up to you if you've got some solid trivia to add.
 	// I wrote 'tailored' on the 'Sailor Stars' item since apparently in the show it fits makoto who's a head taller than everyone else,
 	// which the middle-school uniform didn't, but given it's a high-school uniform it probably would come in a taller fit and i just didn't think of that at the time
+	// it was a few years ago so maybe i just thought it looked pretty bougie and forgot when i wrote these comments
 
 	"item.uniformoperation.chibiblue.description": "A children's school uniform.",
 	"item.uniformoperation.chibiwhite.description": "A children's school uniform.",
@@ -619,7 +620,7 @@
 
 	// Tuxedo Pants
 
-	// Descriptions vaguely suggestively match Tuxedo Mask and Stylish Top Hats items.
+	// Descriptions vaguely suggest matching Tuxedo Mask and Stylish Top Hats items.
 
 	"item.tuxedopants.tuxedomask.description": "For a perfectly regular tuxedo.",
 	"item.tuxedopants.tuxedoclassique.description": "For a perfectly regular tuxedo.",
@@ -697,7 +698,10 @@
 	"item.hakama.aquabeige.b.description": "A beige robe, lower half.",
 	"item.hakama.blackgrey.b.description": "A grey robe, lower half.",
 	"item.hakama.skyyellow.b.description": "A yellow robe, lower half."
-
+	
 	// welcome to the bottom
+
+	// ok class now open ur softcover sailor moon short stories vol. 1 books to page 95 in the bottom-left corner
+
 	// egg egg egg
 }
