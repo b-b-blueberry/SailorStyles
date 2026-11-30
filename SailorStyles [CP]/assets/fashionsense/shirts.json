@@ -1,0 +1,6004 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/PeacefulEnd/FashionSense/ShirtData",
+      "Entries": {
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.BeigeButtonup": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.BeigeButtonup",
+          "FrontShirt": {
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.BeigeSuperCropTop": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.BeigeSuperCropTop",
+          "FrontShirt": {
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.BlackBlouseAndBlazer": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.BlackBlouseAndBlazer",
+          "FrontShirt": {
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.BlackDressTop": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.BlackDressTop",
+          "FrontShirt": {
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.BlackDressTopAndJacket": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.BlackDressTopAndJacket",
+          "FrontShirt": {
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.BlackTopAndBlazer": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.BlackTopAndBlazer",
+          "FrontShirt": {
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.BlueCardigan": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.BlueCardigan",
+          "FrontShirt": {
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.BlueCoatAndAscot": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.BlueCoatAndAscot",
+          "FrontShirt": {
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.BlueCoatAndSweater": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.BlueCoatAndSweater",
+          "FrontShirt": {
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.BlueDressAndJacket": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.BlueDressAndJacket",
+          "FrontShirt": {
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.BlueDungarees": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.BlueDungarees",
+          "FrontShirt": {
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.BlueHoodieOnGreen": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.BlueHoodieOnGreen",
+          "FrontShirt": {
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.BlueJacketOnGreen": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.BlueJacketOnGreen",
+          "FrontShirt": {
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.BlueJacketOnPink": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.BlueJacketOnPink",
+          "FrontShirt": {
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.BlueOverallsOnGreen": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.BlueOverallsOnGreen",
+          "FrontShirt": {
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.BlueTopAndPinkDress": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.BlueTopAndPinkDress",
+          "FrontShirt": {
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.BlueWaistcoat": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.BlueWaistcoat",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 32
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 40
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 48
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 56
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.BlueWinterCoat": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.BlueWinterCoat",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 32
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 40
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 48
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 56
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.BrightBlueJacket": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.BrightBlueJacket",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 32
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 40
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 48
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 56
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.BrownBeltedCamisole": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.BrownBeltedCamisole",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 32
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 40
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 48
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 56
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.CasualPurpleShirt": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.CasualPurpleShirt",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 32
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 40
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 48
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 56
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.ContrastJacket": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.ContrastJacket",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 32
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 40
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 48
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 56
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.CrimsonBlouse": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.CrimsonBlouse",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 32
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 40
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 48
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 56
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.CrimsonOveralls": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.CrimsonOveralls",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 32
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 40
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 48
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 56
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.DarkPullover": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.DarkPullover",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 32
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 40
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 48
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 56
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.DeepBlueSweater": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.DeepBlueSweater",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 32
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 40
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 48
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 56
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.FancyTop": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.FancyTop",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 32
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 40
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 48
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 56
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.FieryWinterCoat": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.FieryWinterCoat",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 32
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 40
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 48
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 56
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.FrillyBlueTop": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.FrillyBlueTop",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 32
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 40
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 48
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 56
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.GreenDownJacket": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.GreenDownJacket",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 104,
+              "Y": 32
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 104,
+              "Y": 40
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 104,
+              "Y": 48
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 104,
+              "Y": 56
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.GreenHoodieAndCoat": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.GreenHoodieAndCoat",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 32
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 40
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 48
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 56
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.GreenJacketAndSweater": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.GreenJacketAndSweater",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 120,
+              "Y": 32
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 120,
+              "Y": 40
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 120,
+              "Y": 48
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 120,
+              "Y": 56
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.GreenRibbonedButtonup": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.GreenRibbonedButtonup",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 64
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 72
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 80
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 88
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.GreenSleevelessTurtleneck": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.GreenSleevelessTurtleneck",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 64
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 72
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 80
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 88
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.CollaredShirtAndSweater": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.CollaredShirtAndSweater",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 64
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 72
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 80
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 88
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.GreenTop": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.GreenTop",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 64
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 72
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 80
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 88
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.GreyHoodieOnPink": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.GreyHoodieOnPink",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 64
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 72
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 80
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 88
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.HomeMadeDress": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.HomeMadeDress",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 64
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 72
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 80
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 88
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.HotPinkOveralls": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.HotPinkOveralls",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 64
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 72
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 80
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 88
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.HotPinkVelvetJacket": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.HotPinkVelvetJacket",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 64
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 72
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 80
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 88
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.LemonBlouseAndBlazer": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.LemonBlouseAndBlazer",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 64
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 72
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 80
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 88
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.MaroonButtonup": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.MaroonButtonup",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 64
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 72
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 80
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 88
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.MaroonJacketOnGreen": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.MaroonJacketOnGreen",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 64
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 72
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 80
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 88
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.MaroonTop": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.MaroonTop",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 64
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 72
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 80
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 88
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.MauveSweater": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.MauveSweater",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 64
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 72
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 80
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 88
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.MusicCriticOutfit": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.MusicCriticOutfit",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 104,
+              "Y": 64
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 104,
+              "Y": 72
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 104,
+              "Y": 80
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 104,
+              "Y": 88
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.OrangeBlouse": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.OrangeBlouse",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 64
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 72
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 80
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 88
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.OrangeButtonup": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.OrangeButtonup",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 120,
+              "Y": 64
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 120,
+              "Y": 72
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 120,
+              "Y": 80
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 120,
+              "Y": 88
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.OrangeCoat": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.OrangeCoat",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 96
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 104
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 112
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 120
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.OrangeCollaredTank": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.OrangeCollaredTank",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 96
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 104
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 112
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 120
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.OrangeDressTop": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.OrangeDressTop",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 96
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 104
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 112
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 120
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.OrangeStripedShirt": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.OrangeStripedShirt",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 96
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 104
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 112
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 120
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.OrangeWrap": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.OrangeWrap",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 96
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 104
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 112
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 120
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.PeaGreenDress": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.PeaGreenDress",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 96
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 104
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 112
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 120
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.PeachyOveralls": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.PeachyOveralls",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 96
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 104
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 112
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 120
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.PhotographersCoat": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.PhotographersCoat",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 96
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 104
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 112
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 120
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.PhotographersTop": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.PhotographersTop",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 96
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 104
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 112
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 120
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.PinkButtonup": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.PinkButtonup",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 96
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 104
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 112
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 120
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.PinkCardigan": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.PinkCardigan",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 96
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 104
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 112
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 120
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.PinkCollaredCoat": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.PinkCollaredCoat",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 96
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 104
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 112
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 120
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.PinkDressAndJacket": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.PinkDressAndJacket",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 96
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 104
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 112
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 120
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.PinkSleevelessTurtleneck": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.PinkSleevelessTurtleneck",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 104,
+              "Y": 96
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 104,
+              "Y": 104
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 104,
+              "Y": 112
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 104,
+              "Y": 120
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.PlainWhiteBlouse": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.PlainWhiteBlouse",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 96
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 104
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 112
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 120
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.PulloverSweater": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.PulloverSweater",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 120,
+              "Y": 96
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 120,
+              "Y": 104
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 120,
+              "Y": 112
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 120,
+              "Y": 120
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.PurpleJacketOnPink": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.PurpleJacketOnPink",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 128
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 136
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 144
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 152
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.RainyDayTop": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.RainyDayTop",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 128
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 136
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 144
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 152
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.RainyDayTopAndBlouse": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.RainyDayTopAndBlouse",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 128
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 136
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 144
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 152
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.RedTurtleneck": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.RedTurtleneck",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 128
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 136
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 144
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 152
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.SalmonPinkHoodie": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.SalmonPinkHoodie",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 128
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 136
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 144
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 152
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.SandyOvershirt": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.SandyOvershirt",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 128
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 136
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 144
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 152
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.SapphireShirt": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.SapphireShirt",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 128
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 136
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 144
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 152
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.ScarletKeyholeTop": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.ScarletKeyholeTop",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 128
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 136
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 144
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 152
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.ScarletTieTop": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.ScarletTieTop",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 128
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 136
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 144
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 152
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.SkyBlueBlouse": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.SkyBlueBlouse",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 128
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 136
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 144
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 152
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.SportyGreenShirt": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.SportyGreenShirt",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 128
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 136
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 144
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 152
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.SportyShirt": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.SportyShirt",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 128
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 136
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 144
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 152
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.SportyTop": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.SportyTop",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 128
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 136
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 144
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 152
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.StrikingBlazer": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.StrikingBlazer",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 104,
+              "Y": 128
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 104,
+              "Y": 136
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 104,
+              "Y": 144
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 104,
+              "Y": 152
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.StripeyGreenShirt": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.StripeyGreenShirt",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 128
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 136
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 144
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 152
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.StripeyPinkTank": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.StripeyPinkTank",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 120,
+              "Y": 128
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 120,
+              "Y": 136
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 120,
+              "Y": 144
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 120,
+              "Y": 152
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.StudiousShirt": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.StudiousShirt",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 160
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 168
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 176
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 184
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.StupidSweater": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.StupidSweater",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 160
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 168
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 176
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 184
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.SummerSuperCropTee": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.SummerSuperCropTee",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 160
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 168
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 176
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 184
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.TrimPinkDress": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.TrimPinkDress",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 160
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 168
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 176
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 184
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.TrimRedJacket": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.TrimRedJacket",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 160
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 168
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 176
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 184
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.TurtleneckAndSweater": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.TurtleneckAndSweater",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 160
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 168
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 176
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 184
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.UglyPullover": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.UglyPullover",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 160
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 168
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 176
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 184
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.VioletShirtAndTie": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.VioletShirtAndTie",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 160
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 168
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 176
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 184
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.WhiteBlouse": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.WhiteBlouse",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 160
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 168
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 176
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 184
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.WhiteCropTop": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.WhiteCropTop",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 160
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 168
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 176
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 184
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.WhiteDress": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.WhiteDress",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 160
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 168
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 176
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 184
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.WhiteWaistcoat": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.WhiteWaistcoat",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 160
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 168
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 176
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 184
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.WickedLife": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.WickedLife",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 160
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 168
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 176
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 184
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.WoollyFleece": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.WoollyFleece",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 104,
+              "Y": 160
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 104,
+              "Y": 168
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 104,
+              "Y": 176
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 104,
+              "Y": 184
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.YellowTieTop": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.YellowTieTop",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 160
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 168
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 176
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 184
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/EverydayHeroes.YellowGreenDress": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.EverydayHeroes.YellowGreenDress",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 120,
+              "Y": 160
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 120,
+              "Y": 168
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 120,
+              "Y": 176
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 120,
+              "Y": 184
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/ManAboutTown.ArcadeTop": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.ManAboutTown.ArcadeTop",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 192
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 200
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 208
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 216
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/ManAboutTown.BeigeJacketGreenTop": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.ManAboutTown.BeigeJacketGreenTop",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 192
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 200
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 208
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 216
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/ManAboutTown.BlueSleevelessTrackTop": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.ManAboutTown.BlueSleevelessTrackTop",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 192
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 200
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 208
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 216
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/ManAboutTown.BusinessCasualShirt": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.ManAboutTown.BusinessCasualShirt",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 192
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 200
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 208
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 216
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/ManAboutTown.CrimsonJacketSandyTop": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.ManAboutTown.CrimsonJacketSandyTop",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 192
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 200
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 208
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 216
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/ManAboutTown.EarthyWaistcoat": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.ManAboutTown.EarthyWaistcoat",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 192
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 200
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 208
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 216
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/ManAboutTown.GreenBlazerOnBlack": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.ManAboutTown.GreenBlazerOnBlack",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 192
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 200
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 208
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 216
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/ManAboutTown.GreenCollarShirt": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.ManAboutTown.GreenCollarShirt",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 192
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 200
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 208
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 216
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/ManAboutTown.LazyPinkButtonup": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.ManAboutTown.LazyPinkButtonup",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 192
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 200
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 208
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 216
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/ManAboutTown.LemonLavendarButtonup": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.ManAboutTown.LemonLavendarButtonup",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 192
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 200
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 208
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 216
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/ManAboutTown.OrangeDoubleShirt": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.ManAboutTown.OrangeDoubleShirt",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 192
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 200
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 208
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 216
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/ManAboutTown.PuffyJoggingTop": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.ManAboutTown.PuffyJoggingTop",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 192
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 200
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 208
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 216
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/ManAboutTown.PurpleJacketOnGreen": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.ManAboutTown.PurpleJacketOnGreen",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 192
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 200
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 208
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 216
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/ManAboutTown.SchoolUniformTuxedo": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.ManAboutTown.SchoolUniformTuxedo",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 104,
+              "Y": 192
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 104,
+              "Y": 200
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 104,
+              "Y": 208
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 104,
+              "Y": 216
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/ManAboutTown.SkiTop": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.ManAboutTown.SkiTop",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 192
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 200
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 208
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 216
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/ManAboutTown.WoolScarfAndCardigan": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.ManAboutTown.WoolScarfAndCardigan",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 120,
+              "Y": 192
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 120,
+              "Y": 200
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 120,
+              "Y": 208
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 120,
+              "Y": 216
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/SailorSuits.ChibiMoon": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.SailorSuits.ChibiMoon",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 224
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 232
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 240
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 248
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/SailorSuits.Jupiter": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.SailorSuits.Jupiter",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 224
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 232
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 240
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 248
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/SailorSuits.Mars": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.SailorSuits.Mars",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 224
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 232
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 240
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 248
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/SailorSuits.Mercury": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.SailorSuits.Mercury",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 224
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 232
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 240
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 248
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/SailorSuits.Moon": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.SailorSuits.Moon",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 224
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 232
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 240
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 248
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/SailorSuits.Neptune": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.SailorSuits.Neptune",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 224
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 232
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 240
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 248
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/SailorSuits.Pluto": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.SailorSuits.Pluto",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 224
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 232
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 240
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 248
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/SailorSuits.Saturn": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.SailorSuits.Saturn",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 224
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 232
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 240
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 248
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/SailorSuits.Uranus": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.SailorSuits.Uranus",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 224
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 232
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 240
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 248
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/SailorSuits.V": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.SailorSuits.V",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 224
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 232
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 240
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 248
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/SailorSuits.Venus": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.SailorSuits.Venus",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 224
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 232
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 240
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 248
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/SakuraKimono.Dye.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.SakuraKimono.Dye.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 256
+            },
+            "ColorMasks": [
+              [
+                58,
+                25,
+                74
+              ],
+              [
+                144,
+                89,
+                121
+              ],
+              [
+                201,
+                163,
+                180
+              ],
+              [
+                229,
+                225,
+                220
+              ]
+            ]
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 264
+            },
+            "ColorMasks": [
+              [
+                58,
+                25,
+                74
+              ],
+              [
+                144,
+                89,
+                121
+              ],
+              [
+                201,
+                163,
+                180
+              ],
+              [
+                229,
+                225,
+                220
+              ]
+            ]
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 272
+            },
+            "ColorMasks": [
+              [
+                58,
+                25,
+                74
+              ],
+              [
+                144,
+                89,
+                121
+              ],
+              [
+                201,
+                163,
+                180
+              ],
+              [
+                229,
+                225,
+                220
+              ]
+            ]
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 280
+            },
+            "ColorMasks": [
+              [
+                58,
+                25,
+                74
+              ],
+              [
+                144,
+                89,
+                121
+              ],
+              [
+                201,
+                163,
+                180
+              ],
+              [
+                229,
+                225,
+                220
+              ]
+            ]
+          }
+        },
+        "blueberry.SailorStyles/Shirt/SakuraKimono.Aqua.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.SakuraKimono.Aqua.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 256
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 264
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 272
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 280
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/SakuraKimono.Blue.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.SakuraKimono.Blue.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 256
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 264
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 272
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 280
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/SakuraKimono.Green.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.SakuraKimono.Green.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 256
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 264
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 272
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 280
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/SakuraKimono.Lemon.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.SakuraKimono.Lemon.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 256
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 264
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 272
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 280
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/SakuraKimono.Orange.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.SakuraKimono.Orange.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 256
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 264
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 272
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 280
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/SakuraKimono.Pink.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.SakuraKimono.Pink.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 256
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 264
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 272
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 280
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/SakuraKimono.Purple.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.SakuraKimono.Purple.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 256
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 264
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 272
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 280
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/SakuraKimono.Red.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.SakuraKimono.Red.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 256
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 264
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 272
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 280
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/SakuraKimono.White.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.SakuraKimono.White.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 256
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 264
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 272
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 280
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/SakuraKimono.Yellow.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.SakuraKimono.Yellow.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 256
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 264
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 272
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 280
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/SakuraKimono.Black.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.SakuraKimono.Black.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 256
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 264
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 272
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 280
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/StylishRogue.TuxedoBlonde": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.StylishRogue.TuxedoBlonde",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 288
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 296
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 304
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 312
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/StylishRogue.TuxedoClassique": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.StylishRogue.TuxedoClassique",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 288
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 296
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 304
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 312
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/StylishRogue.TuxedoCocktail": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.StylishRogue.TuxedoCocktail",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 288
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 296
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 304
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 312
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/StylishRogue.TuxedoDeFiance": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.StylishRogue.TuxedoDeFiance",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 288
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 296
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 304
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 312
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/StylishRogue.TuxedoDeFleurs": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.StylishRogue.TuxedoDeFleurs",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 288
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 296
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 304
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 312
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/StylishRogue.TuxedoDeLuxe": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.StylishRogue.TuxedoDeLuxe",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 288
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 296
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 304
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 312
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/StylishRogue.TuxedoDeNuit": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.StylishRogue.TuxedoDeNuit",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 288
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 296
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 304
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 312
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/StylishRogue.TuxedoMask": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.StylishRogue.TuxedoMask",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 288
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 296
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 304
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 312
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/StylishRogue.TuxedoMystique": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.StylishRogue.TuxedoMystique",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 288
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 296
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 304
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 312
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/StylishRogue.TuxedoRoyale": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.StylishRogue.TuxedoRoyale",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 288
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 296
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 304
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 312
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/UniformOperation.ChibiBlue": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.UniformOperation.ChibiBlue",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 320
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 328
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 336
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 344
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/UniformOperation.ChibiWhite": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.UniformOperation.ChibiWhite",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 320
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 328
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 336
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 344
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/UniformOperation.Jupiter": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.UniformOperation.Jupiter",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 320
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 328
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 336
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 344
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/UniformOperation.Mars": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.UniformOperation.Mars",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 320
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 328
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 336
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 344
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/UniformOperation.Mercury": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.UniformOperation.Mercury",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 320
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 328
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 336
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 344
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/UniformOperation.Moon": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.UniformOperation.Moon",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 320
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 328
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 336
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 344
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/UniformOperation.Stars": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.UniformOperation.Stars",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 320
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 328
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 336
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 344
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/UniformOperation.Venus": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.UniformOperation.Venus",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 320
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 328
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 336
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 344
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/Yukata.Dye.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.Yukata.Dye.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 352
+            },
+            "ColorMasks": [
+              [
+                58,
+                25,
+                73
+              ],
+              [
+                144,
+                89,
+                121
+              ],
+              [
+                201,
+                163,
+                180
+              ],
+              [
+                229,
+                225,
+                220
+              ]
+            ]
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 360
+            },
+            "ColorMasks": [
+              [
+                58,
+                25,
+                73
+              ],
+              [
+                144,
+                89,
+                121
+              ],
+              [
+                201,
+                163,
+                180
+              ],
+              [
+                229,
+                225,
+                220
+              ]
+            ]
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 368
+            },
+            "ColorMasks": [
+              [
+                58,
+                25,
+                73
+              ],
+              [
+                144,
+                89,
+                121
+              ],
+              [
+                201,
+                163,
+                180
+              ],
+              [
+                229,
+                225,
+                220
+              ]
+            ]
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 376
+            },
+            "ColorMasks": [
+              [
+                58,
+                25,
+                73
+              ],
+              [
+                144,
+                89,
+                121
+              ],
+              [
+                201,
+                163,
+                180
+              ],
+              [
+                229,
+                225,
+                220
+              ]
+            ]
+          }
+        },
+        "blueberry.SailorStyles/Shirt/Yukata.Indigo.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.Yukata.Indigo.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 352
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 360
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 368
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 376
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/Yukata.Beige.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.Yukata.Beige.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 352
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 360
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 368
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 376
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/Yukata.Black.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.Yukata.Black.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 352
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 360
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 368
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 376
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/Yukata.Red.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.Yukata.Red.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 352
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 360
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 368
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 376
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/Yukata.Blue.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.Yukata.Blue.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 352
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 360
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 368
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 376
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/Yukata.Grey.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.Yukata.Grey.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 352
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 360
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 368
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 376
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/Yukata.White.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.Yukata.White.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 352
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 360
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 368
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 376
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/Yukata.Green.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.Yukata.Green.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 352
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 360
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 368
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 376
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/Yukata.Brown.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.Yukata.Brown.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 352
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 360
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 368
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 376
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/Yukata.Purple.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.Yukata.Purple.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 352
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 360
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 368
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 376
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/Hakama.Dye.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.Hakama.Dye.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 128,
+              "Y": 384
+            }
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 128,
+              "Y": 392
+            }
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 128,
+              "Y": 400
+            }
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 128,
+              "Y": 408
+            }
+          }
+        },
+        "blueberry.SailorStyles/Shirt/Hakama.WhiteGreen.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.Hakama.WhiteGreen.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 384
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 392
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 400
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 8,
+              "Y": 408
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/Hakama.BeigeBrown.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.Hakama.BeigeBrown.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 384
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 392
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 400
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 408
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/Hakama.WhiteBlack.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.Hakama.WhiteBlack.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 384
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 392
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 400
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 24,
+              "Y": 408
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/Hakama.WhiteTeal.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.Hakama.WhiteTeal.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 384
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 392
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 400
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 408
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/Hakama.WhiteRed.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.Hakama.WhiteRed.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 384
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 392
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 400
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 40,
+              "Y": 408
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/Hakama.WhiteMagenta.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.Hakama.WhiteMagenta.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 384
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 392
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 400
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 408
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/Hakama.GreenWhite.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.Hakama.GreenWhite.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 384
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 392
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 400
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 56,
+              "Y": 408
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/Hakama.WhitePeach.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.Hakama.WhitePeach.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 384
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 392
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 400
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 408
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/Hakama.SnowBlue.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.Hakama.SnowBlue.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 384
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 392
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 400
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 72,
+              "Y": 408
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/Hakama.WhitePurple.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.Hakama.WhitePurple.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 384
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 392
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 400
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 408
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/Hakama.WhiteYellow.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.Hakama.WhiteYellow.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 384
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 392
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 400
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 88,
+              "Y": 408
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/Hakama.AquaBeige.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.Hakama.AquaBeige.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 384
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 392
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 400
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 408
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/Hakama.BlackGrey.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.Hakama.BlackGrey.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 104,
+              "Y": 384
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 104,
+              "Y": 392
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 104,
+              "Y": 400
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 104,
+              "Y": 408
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Shirt/Hakama.SkyYellow.T": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(S)blueberry.SailorStyles.Hakama.SkyYellow.T",
+          "FrontShirt": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 384
+            },
+            "DisableGrayscale": true
+          },
+          "RightShirt": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 392
+            },
+            "DisableGrayscale": true
+          },
+          "LeftShirt": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 400
+            },
+            "DisableGrayscale": true
+          },
+          "BackShirt": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 408
+            },
+            "DisableGrayscale": true
+          }
+        }
+      }
+    }
+  ]
+}

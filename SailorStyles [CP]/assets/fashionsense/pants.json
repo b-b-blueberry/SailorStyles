@@ -1,0 +1,520 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/PeacefulEnd/FashionSense/PantsData",
+      "Entries": {
+        "blueberry.SailorStyles/Pants/SkirtsNStuff.WavySkirt": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.SkirtsNStuff.WavySkirt",
+          "FrontPants": {
+            "ColorMaskLayers": [
+              {
+                "DefaultColor": [
+                  75,
+                  100,
+                  175
+                ],
+                "Values": []
+              }
+            ]
+          },
+          "RightPants": {
+            "ColorMaskLayers": [
+              {
+                "DefaultColor": [
+                  75,
+                  100,
+                  175
+                ],
+                "Values": []
+              }
+            ]
+          },
+          "LeftPants": {
+            "ColorMaskLayers": [
+              {
+                "DefaultColor": [
+                  75,
+                  100,
+                  175
+                ],
+                "Values": []
+              }
+            ]
+          },
+          "BackPants": {
+            "ColorMaskLayers": [
+              {
+                "DefaultColor": [
+                  75,
+                  100,
+                  175
+                ],
+                "Values": []
+              }
+            ]
+          }
+        },
+        "blueberry.SailorStyles/Pants/SkirtsNStuff.BlackDress": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.SkirtsNStuff.BlackDress"
+        },
+        "blueberry.SailorStyles/Pants/SkirtsNStuff.BlueDress": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.SkirtsNStuff.BlueDress"
+        },
+        "blueberry.SailorStyles/Pants/SkirtsNStuff.GreenDress": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.SkirtsNStuff.GreenDress"
+        },
+        "blueberry.SailorStyles/Pants/SkirtsNStuff.OrangeDress": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.SkirtsNStuff.OrangeDress"
+        },
+        "blueberry.SailorStyles/Pants/SkirtsNStuff.PinkDress": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.SkirtsNStuff.PinkDress"
+        },
+        "blueberry.SailorStyles/Pants/SkirtsNStuff.PurpleDress": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.SkirtsNStuff.PurpleDress"
+        },
+        "blueberry.SailorStyles/Pants/SkirtsNStuff.WhiteDress": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.SkirtsNStuff.WhiteDress"
+        },
+        "blueberry.SailorStyles/Pants/SakuraKimono.Dye.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.SakuraKimono.Dye.B",
+          "FrontPants": {
+            "ColorMaskLayers": [
+              {
+                "DefaultColor": [
+                  255,
+                  255,
+                  255
+                ],
+                "Values": []
+              }
+            ]
+          },
+          "RightPants": {
+            "ColorMaskLayers": [
+              {
+                "DefaultColor": [
+                  255,
+                  255,
+                  255
+                ],
+                "Values": []
+              }
+            ]
+          },
+          "LeftPants": {
+            "ColorMaskLayers": [
+              {
+                "DefaultColor": [
+                  255,
+                  255,
+                  255
+                ],
+                "Values": []
+              }
+            ]
+          },
+          "BackPants": {
+            "ColorMaskLayers": [
+              {
+                "DefaultColor": [
+                  255,
+                  255,
+                  255
+                ],
+                "Values": []
+              }
+            ]
+          }
+        },
+        "blueberry.SailorStyles/Pants/SakuraKimono.Aqua.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.SakuraKimono.Aqua.B"
+        },
+        "blueberry.SailorStyles/Pants/SakuraKimono.Blue.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.SakuraKimono.Blue.B"
+        },
+        "blueberry.SailorStyles/Pants/SakuraKimono.Green.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.SakuraKimono.Green.B"
+        },
+        "blueberry.SailorStyles/Pants/SakuraKimono.Lemon.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.SakuraKimono.Lemon.B"
+        },
+        "blueberry.SailorStyles/Pants/SakuraKimono.Orange.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.SakuraKimono.Orange.B"
+        },
+        "blueberry.SailorStyles/Pants/SakuraKimono.Pink.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.SakuraKimono.Pink.B"
+        },
+        "blueberry.SailorStyles/Pants/SakuraKimono.Purple.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.SakuraKimono.Purple.B"
+        },
+        "blueberry.SailorStyles/Pants/SakuraKimono.Red.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.SakuraKimono.Red.B"
+        },
+        "blueberry.SailorStyles/Pants/SakuraKimono.White.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.SakuraKimono.White.B"
+        },
+        "blueberry.SailorStyles/Pants/SakuraKimono.Yellow.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.SakuraKimono.Yellow.B"
+        },
+        "blueberry.SailorStyles/Pants/SakuraKimono.Black.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.SakuraKimono.Black.B"
+        },
+        "blueberry.SailorStyles/Pants/TuxedoPants.TuxedoBlanc": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.TuxedoPants.TuxedoBlanc"
+        },
+        "blueberry.SailorStyles/Pants/TuxedoPants.TuxedoClassique": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.TuxedoPants.TuxedoClassique"
+        },
+        "blueberry.SailorStyles/Pants/TuxedoPants.TuxedoCocktail": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.TuxedoPants.TuxedoCocktail"
+        },
+        "blueberry.SailorStyles/Pants/TuxedoPants.TuxedoDeFiance": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.TuxedoPants.TuxedoDeFiance"
+        },
+        "blueberry.SailorStyles/Pants/TuxedoPants.TuxedoDeFleurs": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.TuxedoPants.TuxedoDeFleurs"
+        },
+        "blueberry.SailorStyles/Pants/TuxedoPants.TuxedoMask": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.TuxedoPants.TuxedoMask"
+        },
+        "blueberry.SailorStyles/Pants/TuxedoPants.TuxedoRoyale": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.TuxedoPants.TuxedoRoyale"
+        },
+        "blueberry.SailorStyles/Pants/Yukata.Dye.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.Yukata.Dye.B",
+          "FrontPants": {
+            "ColorMaskLayers": [
+              {
+                "DefaultColor": [
+                  255,
+                  255,
+                  255
+                ],
+                "Values": []
+              }
+            ]
+          },
+          "RightPants": {
+            "ColorMaskLayers": [
+              {
+                "DefaultColor": [
+                  255,
+                  255,
+                  255
+                ],
+                "Values": []
+              }
+            ]
+          },
+          "LeftPants": {
+            "ColorMaskLayers": [
+              {
+                "DefaultColor": [
+                  255,
+                  255,
+                  255
+                ],
+                "Values": []
+              }
+            ]
+          },
+          "BackPants": {
+            "ColorMaskLayers": [
+              {
+                "DefaultColor": [
+                  255,
+                  255,
+                  255
+                ],
+                "Values": []
+              }
+            ]
+          }
+        },
+        "blueberry.SailorStyles/Pants/Yukata.Indigo.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.Yukata.Indigo.B"
+        },
+        "blueberry.SailorStyles/Pants/Yukata.Beige.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.Yukata.Beige.B"
+        },
+        "blueberry.SailorStyles/Pants/Yukata.Black.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.Yukata.Black.B"
+        },
+        "blueberry.SailorStyles/Pants/Yukata.Red.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.Yukata.Red.B"
+        },
+        "blueberry.SailorStyles/Pants/Yukata.Blue.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.Yukata.Blue.B"
+        },
+        "blueberry.SailorStyles/Pants/Yukata.Grey.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.Yukata.Grey.B"
+        },
+        "blueberry.SailorStyles/Pants/Yukata.White.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.Yukata.White.B"
+        },
+        "blueberry.SailorStyles/Pants/Yukata.Green.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.Yukata.Green.B"
+        },
+        "blueberry.SailorStyles/Pants/Yukata.Brown.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.Yukata.Brown.B"
+        },
+        "blueberry.SailorStyles/Pants/Yukata.Purple.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.Yukata.Purple.B"
+        },
+        "blueberry.SailorStyles/Pants/Hakama.Dye.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.Hakama.Dye.B",
+          "FrontPants": {
+            "ColorMaskLayers": [
+              {
+                "DefaultColor": [
+                  255,
+                  255,
+                  255
+                ],
+                "Values": []
+              }
+            ]
+          },
+          "RightPants": {
+            "ColorMaskLayers": [
+              {
+                "DefaultColor": [
+                  255,
+                  255,
+                  255
+                ],
+                "Values": []
+              }
+            ]
+          },
+          "LeftPants": {
+            "ColorMaskLayers": [
+              {
+                "DefaultColor": [
+                  255,
+                  255,
+                  255
+                ],
+                "Values": []
+              }
+            ]
+          },
+          "BackPants": {
+            "ColorMaskLayers": [
+              {
+                "DefaultColor": [
+                  255,
+                  255,
+                  255
+                ],
+                "Values": []
+              }
+            ]
+          }
+        },
+        "blueberry.SailorStyles/Pants/Hakama.WhiteGreen.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.Hakama.WhiteGreen.B"
+        },
+        "blueberry.SailorStyles/Pants/Hakama.BeigeBrown.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.Hakama.BeigeBrown.B"
+        },
+        "blueberry.SailorStyles/Pants/Hakama.WhiteBlack.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.Hakama.WhiteBlack.B"
+        },
+        "blueberry.SailorStyles/Pants/Hakama.WhiteTeal.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.Hakama.WhiteTeal.B"
+        },
+        "blueberry.SailorStyles/Pants/Hakama.WhiteRed.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.Hakama.WhiteRed.B"
+        },
+        "blueberry.SailorStyles/Pants/Hakama.WhiteMagenta.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.Hakama.WhiteMagenta.B"
+        },
+        "blueberry.SailorStyles/Pants/Hakama.GreenWhite.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.Hakama.GreenWhite.B"
+        },
+        "blueberry.SailorStyles/Pants/Hakama.WhitePeach.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.Hakama.WhitePeach.B"
+        },
+        "blueberry.SailorStyles/Pants/Hakama.SnowBlue.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.Hakama.SnowBlue.B"
+        },
+        "blueberry.SailorStyles/Pants/Hakama.WhitePurple.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.Hakama.WhitePurple.B"
+        },
+        "blueberry.SailorStyles/Pants/Hakama.WhiteYellow.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.Hakama.WhiteYellow.B"
+        },
+        "blueberry.SailorStyles/Pants/Hakama.AquaBeige.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.Hakama.AquaBeige.B"
+        },
+        "blueberry.SailorStyles/Pants/Hakama.BlackGrey.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.Hakama.BlackGrey.B"
+        },
+        "blueberry.SailorStyles/Pants/Hakama.SkyYellow.B": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(P)blueberry.SailorStyles.Hakama.SkyYellow.B"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/PeacefulEnd/FashionSense/HatData",
+      "Entries": {
+        "blueberry.SailorStyles/Hat/HatsAndPieces.BigRedBow": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(H)blueberry.SailorStyles.HatsAndPieces.BigRedBow",
+          "FrontHat": {
+            "DisableGrayscale": true
+          },
+          "RightHat": {
+            "DisableGrayscale": true
+          },
+          "LeftHat": {
+            "DisableGrayscale": true
+          },
+          "BackHat": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Hat/HatsAndPieces.BlackDominoMask": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(H)blueberry.SailorStyles.HatsAndPieces.BlackDominoMask",
+          "FrontHat": {
+            "DisableGrayscale": true
+          },
+          "RightHat": {
+            "DisableGrayscale": true
+          },
+          "LeftHat": {
+            "DisableGrayscale": true
+          },
+          "BackHat": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Hat/HatsAndPieces.ClearDominoMask": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(H)blueberry.SailorStyles.HatsAndPieces.ClearDominoMask",
+          "FrontHat": {
+            "DisableGrayscale": true
+          },
+          "RightHat": {
+            "DisableGrayscale": true
+          },
+          "LeftHat": {
+            "DisableGrayscale": true
+          },
+          "BackHat": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Hat/HatsAndPieces.CrystalDominoMask": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(H)blueberry.SailorStyles.HatsAndPieces.CrystalDominoMask",
+          "FrontHat": {
+            "DisableGrayscale": true
+          },
+          "RightHat": {
+            "DisableGrayscale": true
+          },
+          "LeftHat": {
+            "DisableGrayscale": true
+          },
+          "BackHat": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Hat/HatsAndPieces.CuteBow": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(H)blueberry.SailorStyles.HatsAndPieces.CuteBow",
+          "FrontHat": {
+            "DisableGrayscale": true
+          },
+          "RightHat": {
+            "DisableGrayscale": true
+          },
+          "LeftHat": {
+            "DisableGrayscale": true
+          },
+          "BackHat": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Hat/HatsAndPieces.MoonHairBrooch": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(H)blueberry.SailorStyles.HatsAndPieces.MoonHairBrooch",
+          "FrontHat": {
+            "DisableGrayscale": true
+          },
+          "RightHat": {
+            "DisableGrayscale": true
+          },
+          "LeftHat": {
+            "DisableGrayscale": true
+          },
+          "BackHat": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Hat/HatsAndPieces.RedDominoMask": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(H)blueberry.SailorStyles.HatsAndPieces.RedDominoMask",
+          "FrontHat": {
+            "DisableGrayscale": true
+          },
+          "RightHat": {
+            "DisableGrayscale": true
+          },
+          "LeftHat": {
+            "DisableGrayscale": true
+          },
+          "BackHat": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Hat/HatsAndPieces.SquareShades": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(H)blueberry.SailorStyles.HatsAndPieces.SquareShades",
+          "FrontHat": {
+            "DisableGrayscale": true
+          },
+          "RightHat": {
+            "DisableGrayscale": true
+          },
+          "LeftHat": {
+            "DisableGrayscale": true
+          },
+          "BackHat": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Hat/HatsAndPieces.WhiteBow": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(H)blueberry.SailorStyles.HatsAndPieces.WhiteBow",
+          "FrontHat": {
+            "DisableGrayscale": true
+          },
+          "RightHat": {
+            "DisableGrayscale": true
+          },
+          "LeftHat": {
+            "DisableGrayscale": true
+          },
+          "BackHat": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Hat/HatsAndPieces.WhiteDominoMask": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(H)blueberry.SailorStyles.HatsAndPieces.WhiteDominoMask",
+          "FrontHat": {
+            "DisableGrayscale": true
+          },
+          "RightHat": {
+            "DisableGrayscale": true
+          },
+          "LeftHat": {
+            "DisableGrayscale": true
+          },
+          "BackHat": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Hat/TuxedoTopHats.ChapeauBlanc": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(H)blueberry.SailorStyles.TuxedoTopHats.ChapeauBlanc",
+          "FrontHat": {
+            "DisableGrayscale": true
+          },
+          "RightHat": {
+            "DisableGrayscale": true
+          },
+          "LeftHat": {
+            "DisableGrayscale": true
+          },
+          "BackHat": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Hat/TuxedoTopHats.ChapeauClassique": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(H)blueberry.SailorStyles.TuxedoTopHats.ChapeauClassique",
+          "FrontHat": {
+            "DisableGrayscale": true
+          },
+          "RightHat": {
+            "DisableGrayscale": true
+          },
+          "LeftHat": {
+            "DisableGrayscale": true
+          },
+          "BackHat": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Hat/TuxedoTopHats.ChapeauCocktail": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(H)blueberry.SailorStyles.TuxedoTopHats.ChapeauCocktail",
+          "FrontHat": {
+            "DisableGrayscale": true
+          },
+          "RightHat": {
+            "DisableGrayscale": true
+          },
+          "LeftHat": {
+            "DisableGrayscale": true
+          },
+          "BackHat": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Hat/TuxedoTopHats.ChapeauDeFiance": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(H)blueberry.SailorStyles.TuxedoTopHats.ChapeauDeFiance",
+          "FrontHat": {
+            "DisableGrayscale": true
+          },
+          "RightHat": {
+            "DisableGrayscale": true
+          },
+          "LeftHat": {
+            "DisableGrayscale": true
+          },
+          "BackHat": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Hat/TuxedoTopHats.ChapeauDeFleurs": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(H)blueberry.SailorStyles.TuxedoTopHats.ChapeauDeFleurs",
+          "FrontHat": {
+            "DisableGrayscale": true
+          },
+          "RightHat": {
+            "DisableGrayscale": true
+          },
+          "LeftHat": {
+            "DisableGrayscale": true
+          },
+          "BackHat": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Hat/TuxedoTopHats.ChapeauMask": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(H)blueberry.SailorStyles.TuxedoTopHats.ChapeauMask",
+          "FrontHat": {
+            "DisableGrayscale": true
+          },
+          "RightHat": {
+            "DisableGrayscale": true
+          },
+          "LeftHat": {
+            "DisableGrayscale": true
+          },
+          "BackHat": {
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Hat/TuxedoTopHats.ChapeauRoyale": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "FromItemId": "(H)blueberry.SailorStyles.TuxedoTopHats.ChapeauRoyale",
+          "FrontHat": {
+            "DisableGrayscale": true
+          },
+          "RightHat": {
+            "DisableGrayscale": true
+          },
+          "LeftHat": {
+            "DisableGrayscale": true
+          },
+          "BackHat": {
+            "DisableGrayscale": true
+          }
+        }
+      }
+    }
+  ]
+}

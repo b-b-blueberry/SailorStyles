@@ -1,0 +1,24 @@
+{
+  "Changes": [
+    {
+      "LogName": "Sailor Styles: Hairstyles",
+      "Action": "Include",
+      "FromFile": "assets/fashionsense/hairstyles.json"
+    },
+    {
+      "LogName": "Sailor Styles: Hats",
+      "Action": "Include",
+      "FromFile": "assets/fashionsense/hats.json"
+    },
+    {
+      "LogName": "Sailor Styles: Shirts",
+      "Action": "Include",
+      "FromFile": "assets/fashionsense/shirts.json"
+    },
+    {
+      "LogName": "Sailor Styles: Pants",
+      "Action": "Include",
+      "FromFile": "assets/fashionsense/pants.json"
+    }
+  ]
+}

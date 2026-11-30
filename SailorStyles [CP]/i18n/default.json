@@ -28,6 +28,21 @@
 
 
 
+	// Hairstyles
+
+	// Names refer to characters by title, not by given name, to reduce confusion as to who's who.
+
+	"hairstyles.moon.name": "Moon",
+	"hairstyles.chibi.name": "Chibi",
+	"hairstyles.mercury.name": "Mercury",
+	"hairstyles.mars.name": "Mars",
+	"hairstyles.jupiter.name": "Jupiter",
+	"hairstyles.venus.name": "Venus",
+	"hairstyles.uranus.name": "Uranus",
+	"hairstyles.neptune.name": "Neptune",
+	"hairstyles.pluto.name": "Pluto",
+	"hairstyles.saturn.name": "Saturn",
+
 	// Hats And Pieces
 
 	// Names are mostly descriptive, no particular importance or theme.
@@ -706,7 +721,7 @@
 	"item.hakama.aquabeige.b.description": "A beige robe, lower half.",
 	"item.hakama.blackgrey.b.description": "A grey robe, lower half.",
 	"item.hakama.skyyellow.b.description": "A yellow robe, lower half."
-	
+
 	// welcome to the bottom
 
 	// ok class now open ur softcover sailor moon short stories vol. 1 books to page 95 in the bottom-left corner

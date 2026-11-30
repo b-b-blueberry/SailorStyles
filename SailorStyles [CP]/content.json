@@ -30,6 +30,14 @@
 			"LogName": "Sailor Styles: Shops",
 			"Action": "Include",
 			"FromFile": "assets/shops.json"
+		},
+		{
+			"LogName": "Sailor Styles: Fashion Sense",
+			"Action": "Include",
+			"FromFile": "assets/fashionsense/fashionsense.json",
+			"When": {
+				"HasMod": "PeacefulEnd.FashionSense"
+			}
 		}
 	]
 }

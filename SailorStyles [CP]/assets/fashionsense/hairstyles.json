@@ -1,0 +1,1010 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/PeacefulEnd/FashionSense/HairData",
+      "Entries": {
+        "blueberry.SailorStyles/Hair/41540000": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "Name": "{{i18n:hairstyles.moon.name}}",
+          "TexturePath": "Characters/Farmer/blueberry.SailorStyles.Hairstyles",
+          "FrontHair": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 0
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            }
+          },
+          "RightHair": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 32
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            }
+          },
+          "LeftHair": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 32
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "Flipped": true
+          },
+          "BackHair": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 64
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            }
+          }
+        },
+        "blueberry.SailorStyles/Hair/41540001": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "Name": "{{i18n:hairstyles.chibi.name}}",
+          "TexturePath": "Characters/Farmer/blueberry.SailorStyles.Hairstyles",
+          "FrontHair": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 0
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            }
+          },
+          "RightHair": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 32
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            }
+          },
+          "LeftHair": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 32
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "Flipped": true
+          },
+          "BackHair": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 64
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            }
+          }
+        },
+        "blueberry.SailorStyles/Hair/41540002": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "Name": "{{i18n:hairstyles.mercury.name}}",
+          "TexturePath": "Characters/Farmer/blueberry.SailorStyles.Hairstyles",
+          "FrontHair": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 0
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            }
+          },
+          "RightHair": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 32
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            }
+          },
+          "LeftHair": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 32
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "Flipped": true
+          },
+          "BackHair": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 64
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            }
+          }
+        },
+        "blueberry.SailorStyles/Hair/41540003": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "Name": "{{i18n:hairstyles.mars.name}}",
+          "TexturePath": "Characters/Farmer/blueberry.SailorStyles.Hairstyles",
+          "FrontHair": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 0
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            }
+          },
+          "RightHair": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 32
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            }
+          },
+          "LeftHair": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 32
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "Flipped": true
+          },
+          "BackHair": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 64
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            }
+          }
+        },
+        "blueberry.SailorStyles/Hair/41540004": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "Name": "{{i18n:hairstyles.jupiter.name}}",
+          "TexturePath": "Characters/Farmer/blueberry.SailorStyles.Hairstyles",
+          "FrontHair": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 0
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            }
+          },
+          "RightHair": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 32
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            }
+          },
+          "LeftHair": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 32
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "Flipped": true
+          },
+          "BackHair": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 64
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            }
+          }
+        },
+        "blueberry.SailorStyles/Hair/41540005": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "Name": "{{i18n:hairstyles.venus.name}}",
+          "TexturePath": "Characters/Farmer/blueberry.SailorStyles.Hairstyles",
+          "FrontHair": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 0
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            }
+          },
+          "RightHair": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 32
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            }
+          },
+          "LeftHair": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 32
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "Flipped": true
+          },
+          "BackHair": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 64
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            }
+          }
+        },
+        "blueberry.SailorStyles/Hair/41540006": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "Name": "{{i18n:hairstyles.uranus.name}}",
+          "TexturePath": "Characters/Farmer/blueberry.SailorStyles.Hairstyles",
+          "FrontHair": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 0
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            }
+          },
+          "RightHair": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 32
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            }
+          },
+          "LeftHair": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 32
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "Flipped": true
+          },
+          "BackHair": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 64
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            }
+          }
+        },
+        "blueberry.SailorStyles/Hair/41540007": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "Name": "{{i18n:hairstyles.neptune.name}}",
+          "TexturePath": "Characters/Farmer/blueberry.SailorStyles.Hairstyles",
+          "FrontHair": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 0
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            }
+          },
+          "RightHair": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 32
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            }
+          },
+          "LeftHair": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 32
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "Flipped": true
+          },
+          "BackHair": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 64
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            }
+          }
+        },
+        "blueberry.SailorStyles/Hair/41540008": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "Name": "{{i18n:hairstyles.pluto.name}}",
+          "TexturePath": "Characters/Farmer/blueberry.SailorStyles.Hairstyles",
+          "FrontHair": {
+            "StartingPosition": {
+              "X": 128,
+              "Y": 0
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            }
+          },
+          "RightHair": {
+            "StartingPosition": {
+              "X": 128,
+              "Y": 32
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            }
+          },
+          "LeftHair": {
+            "StartingPosition": {
+              "X": 128,
+              "Y": 32
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "Flipped": true
+          },
+          "BackHair": {
+            "StartingPosition": {
+              "X": 128,
+              "Y": 64
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            }
+          }
+        },
+        "blueberry.SailorStyles/Hair/41540009": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "Name": "{{i18n:hairstyles.saturn.name}}",
+          "TexturePath": "Characters/Farmer/blueberry.SailorStyles.Hairstyles",
+          "FrontHair": {
+            "StartingPosition": {
+              "X": 144,
+              "Y": 0
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            }
+          },
+          "RightHair": {
+            "StartingPosition": {
+              "X": 144,
+              "Y": 32
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            }
+          },
+          "LeftHair": {
+            "StartingPosition": {
+              "X": 144,
+              "Y": 32
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "Flipped": true
+          },
+          "BackHair": {
+            "StartingPosition": {
+              "X": 144,
+              "Y": 64
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            }
+          }
+        },
+        "blueberry.SailorStyles/Hair/41540100": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "Name": "{{i18n:hairstyles.moon.name}}",
+          "TexturePath": "Characters/Farmer/blueberry.SailorStyles.Hairstyles",
+          "FrontHair": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 128
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true
+          },
+          "RightHair": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 160
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true
+          },
+          "LeftHair": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 160
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true,
+            "Flipped": true
+          },
+          "BackHair": {
+            "StartingPosition": {
+              "X": 0,
+              "Y": 192
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Hair/41540101": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "Name": "{{i18n:hairstyles.chibi.name}}",
+          "TexturePath": "Characters/Farmer/blueberry.SailorStyles.Hairstyles",
+          "FrontHair": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 128
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true
+          },
+          "RightHair": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 160
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true
+          },
+          "LeftHair": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 160
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true,
+            "Flipped": true
+          },
+          "BackHair": {
+            "StartingPosition": {
+              "X": 16,
+              "Y": 192
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Hair/41540102": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "Name": "{{i18n:hairstyles.mercury.name}}",
+          "TexturePath": "Characters/Farmer/blueberry.SailorStyles.Hairstyles",
+          "FrontHair": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 128
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true
+          },
+          "RightHair": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 160
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true
+          },
+          "LeftHair": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 160
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true,
+            "Flipped": true
+          },
+          "BackHair": {
+            "StartingPosition": {
+              "X": 32,
+              "Y": 192
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Hair/41540103": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "Name": "{{i18n:hairstyles.mars.name}}",
+          "TexturePath": "Characters/Farmer/blueberry.SailorStyles.Hairstyles",
+          "FrontHair": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 128
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true
+          },
+          "RightHair": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 160
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true
+          },
+          "LeftHair": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 160
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true,
+            "Flipped": true
+          },
+          "BackHair": {
+            "StartingPosition": {
+              "X": 48,
+              "Y": 192
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Hair/41540104": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "Name": "{{i18n:hairstyles.jupiter.name}}",
+          "TexturePath": "Characters/Farmer/blueberry.SailorStyles.Hairstyles",
+          "FrontHair": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 128
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true
+          },
+          "RightHair": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 160
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true
+          },
+          "LeftHair": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 160
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true,
+            "Flipped": true
+          },
+          "BackHair": {
+            "StartingPosition": {
+              "X": 64,
+              "Y": 192
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Hair/41540105": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "Name": "{{i18n:hairstyles.venus.name}}",
+          "TexturePath": "Characters/Farmer/blueberry.SailorStyles.Hairstyles",
+          "FrontHair": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 128
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true
+          },
+          "RightHair": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 160
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true
+          },
+          "LeftHair": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 160
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true,
+            "Flipped": true
+          },
+          "BackHair": {
+            "StartingPosition": {
+              "X": 80,
+              "Y": 192
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Hair/41540106": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "Name": "{{i18n:hairstyles.uranus.name}}",
+          "TexturePath": "Characters/Farmer/blueberry.SailorStyles.Hairstyles",
+          "FrontHair": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 128
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true
+          },
+          "RightHair": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 160
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true
+          },
+          "LeftHair": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 160
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true,
+            "Flipped": true
+          },
+          "BackHair": {
+            "StartingPosition": {
+              "X": 96,
+              "Y": 192
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Hair/41540107": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "Name": "{{i18n:hairstyles.neptune.name}}",
+          "TexturePath": "Characters/Farmer/blueberry.SailorStyles.Hairstyles",
+          "FrontHair": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 128
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true
+          },
+          "RightHair": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 160
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true
+          },
+          "LeftHair": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 160
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true,
+            "Flipped": true
+          },
+          "BackHair": {
+            "StartingPosition": {
+              "X": 112,
+              "Y": 192
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Hair/41540108": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "Name": "{{i18n:hairstyles.pluto.name}}",
+          "TexturePath": "Characters/Farmer/blueberry.SailorStyles.Hairstyles",
+          "FrontHair": {
+            "StartingPosition": {
+              "X": 128,
+              "Y": 128
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true
+          },
+          "RightHair": {
+            "StartingPosition": {
+              "X": 128,
+              "Y": 160
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true
+          },
+          "LeftHair": {
+            "StartingPosition": {
+              "X": 128,
+              "Y": 160
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true,
+            "Flipped": true
+          },
+          "BackHair": {
+            "StartingPosition": {
+              "X": 128,
+              "Y": 192
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true
+          }
+        },
+        "blueberry.SailorStyles/Hair/41540109": {
+          "Author": "blueberry",
+          "PackName": "Sailor Styles",
+          "PackId": "blueberry.SailorStyles",
+          "Name": "{{i18n:hairstyles.saturn.name}}",
+          "TexturePath": "Characters/Farmer/blueberry.SailorStyles.Hairstyles",
+          "FrontHair": {
+            "StartingPosition": {
+              "X": 144,
+              "Y": 128
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true
+          },
+          "RightHair": {
+            "StartingPosition": {
+              "X": 144,
+              "Y": 160
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true
+          },
+          "LeftHair": {
+            "StartingPosition": {
+              "X": 144,
+              "Y": 160
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true,
+            "Flipped": true
+          },
+          "BackHair": {
+            "StartingPosition": {
+              "X": 144,
+              "Y": 192
+            },
+            "HairSize": {
+              "Width": 16,
+              "Length": 32
+            },
+            "DisableGrayscale": true
+          }
+        }
+      }
+    }
+  ]
+}
